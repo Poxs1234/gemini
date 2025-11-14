@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoryGeneratorAPI", "StoryGeneratorAPI\StoryGeneratorAPI.csproj", "{B01B3397-E3A5-E048-7721-0531EB796075}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B01B3397-E3A5-E048-7721-0531EB796075}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B01B3397-E3A5-E048-7721-0531EB796075}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B01B3397-E3A5-E048-7721-0531EB796075}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B01B3397-E3A5-E048-7721-0531EB796075}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C1F05BF-0FF8-4559-8401-AC01D0E50288}
+	EndGlobalSection
+EndGlobal

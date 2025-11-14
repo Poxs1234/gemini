@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: api-gemini
+    env: docker
+    region: oregon
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production

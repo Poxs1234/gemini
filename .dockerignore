@@ -1,0 +1,14 @@
+bin/
+obj/
+.git
+.gitignore
+.vs
+.vscode
+.user
+*.user
+*.userprefs
+*.sln.docstates
+*.suo
+node_modules/
+npm-debug.log
+.DS_Store
